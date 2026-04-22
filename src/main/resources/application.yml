@@ -1,0 +1,15 @@
+micronaut:
+  application:
+    name: redis-playground
+  server:
+    port: 8080
+
+redis:
+  cluster:
+    nodes:
+      - localhost:7001
+      - localhost:7002
+      - localhost:7003
+      - localhost:7004
+      - localhost:7005
+      - localhost:7006
